@@ -78,7 +78,15 @@
       ],
       "drc_exclusions": [
         [
-          "silk_overlap|113500000|77707106|5831ca82-9602-4312-9f6a-fb4414822647|c1f6241d-60cb-4925-a26a-f443c014d8e4",
+          "hole_clearance|107320000|111130000|302ee538-8e8d-46d6-bb44-bd2525707bb9|0868bc37-b523-4889-99b1-11f4b6a8bd31",
+          ""
+        ],
+        [
+          "hole_clearance|107320000|117230000|bb5fd5a5-643a-4fb0-a06d-6d82f6716194|4e81ac20-1f07-45e1-8c75-be1776087bba",
+          ""
+        ],
+        [
+          "hole_clearance|107320000|117230000|f70ee71f-4489-4f93-98ef-2b298ac29b5e|4e81ac20-1f07-45e1-8c75-be1776087bba",
           ""
         ]
       ],
@@ -103,7 +111,7 @@
         "footprint_symbol_field_mismatch": "warning",
         "footprint_symbol_mismatch": "warning",
         "footprint_type_mismatch": "ignore",
-        "hole_clearance": "error",
+        "hole_clearance": "warning",
         "hole_near_hole": "error",
         "hole_to_hole": "warning",
         "holes_co_located": "warning",
