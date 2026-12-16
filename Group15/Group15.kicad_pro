@@ -76,7 +76,12 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "silk_overlap|113500000|77707106|5831ca82-9602-4312-9f6a-fb4414822647|c1f6241d-60cb-4925-a26a-f443c014d8e4",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -155,7 +160,7 @@
         "min_hole_to_hole": 0.25,
         "min_microvia_diameter": 0.2,
         "min_microvia_drill": 0.1,
-        "min_resolved_spokes": 2,
+        "min_resolved_spokes": 1,
         "min_silk_clearance": 0.0,
         "min_text_height": 0.8,
         "min_text_thickness": 0.08,

@@ -2,6 +2,8 @@
 
 <a href="https://advancedpcbdesign.github.io/PCB/schematic.pdf"><strong>View Schematic (pdf) »</strong></a>
 
+![3D render of board in KiCad](Group15/render.png)
+
 ## KiCad Setup
 
 ### git
